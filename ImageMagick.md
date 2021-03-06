@@ -10,7 +10,7 @@
 - Step 6: Select where you want to install ImageMagick. I suggest your C:\ drive, the default path. It does not take up much space, at the time of writing this, it's approximately 50.9MB.
 - Step 7: This creates a shortcut in your Start Menu folder, just click Next.
 - Step 8: Now we have some options to choose from, the defaults are fine, but you don't really need a desktop icon:
-  - ![image](https://user-images.githubusercontent.com/12800223/110210455-69f74780-7e57-11eb-87e6-f5d7283a23e2.png)
+  - ![Installation Options](https://user-images.githubusercontent.com/12800223/110210653-38cb4700-7e58-11eb-926b-560a4009f71f.png)
 - Step 9: Click Install.
 - Step 10: After it finishes installing, you can verify it's working by following the instructions on this page, or simply click Next.
 - Step 11: Uncheck "View index.html", and click Finish.
