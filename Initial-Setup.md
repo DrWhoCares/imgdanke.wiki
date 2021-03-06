@@ -18,6 +18,7 @@
     - If you know what you're doing, you can use the 8bpp or 4bpp color presets.
       - Note that if you choose the magick color presets, you may need to manually select a dither type, otherwise you'll have a lot of banding.
 - **Step 9:** Select the files you want to perform the operation on.
+  - If the files you want to select are `.psd` files, ensure the `Include PSDs` CheckBox is selected. Note that the PSD file needs to have been saved with `Maximize Compatibility` turned on (the default) for this option to work.
 - **Step 10:** Click `Start` and wait until it finishes.
 
 ### To Update ImageMagick:
