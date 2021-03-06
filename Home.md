@@ -1,1 +1,4 @@
-Welcome to the imgdanke wiki!
+## Table of Contents:
+- Initial Setup
+- ImageMagick
+- pingo
